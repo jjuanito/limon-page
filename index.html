@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ay limon prechocho</title>
+
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #111;
+            font-family: Arial, sans-serif;
+        }
+
+        #contenedor {
+            text-align: center;
+        }
+
+        #boton {
+            padding: 20px 35px;
+            font-size: 24px;
+            font-weight: bold;
+            border: none;
+            border-radius: 15px;
+            cursor: pointer;
+            background: #ffd92f;
+            color: #222;
+            transition: 0.2s;
+        }
+
+        #boton:hover {
+            transform: scale(1.08);
+            background: #ffe66d;
+        }
+
+        #video {
+            display: none;
+            width: 80vw;
+            max-width: 800px;
+            border-radius: 15px;
+            margin-top: 20px;
+        }
+
+        #titulo {
+            display: none;
+            color: white;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="contenedor">
+
+        <button id="boton" onclick="reproducirLimon()">
+            Ay limon prechocho 🍋
+        </button>
+
+        <h1 id="titulo">🍋 SE ENOJÓ LIMÓN 🍋</h1>
+
+        <video id="video" controls>
+            <source src="limon.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+        </video>
+
+    </div>
+
+    <script>
+        function reproducirLimon() {
+            const boton = document.getElementById("boton");
+            const video = document.getElementById("video");
+            const titulo = document.getElementById("titulo");
+
+            boton.style.display = "none";
+            titulo.style.display = "block";
+            video.style.display = "block";
+
+            video.play();
+        }
+    </script>
+
+</body>
+</html>
